@@ -23,7 +23,6 @@ IT student with a Computer Networks technician background and solid software dev
 | [`networking/`](./networking) | Protocols, services, traffic analysis, network security |
 | [`detection/`](./detection) | Threat analysis, IoCs, detection techniques, MITRE ATT&CK notes |
 | [`incident-response/`](./incident-response) | Investigation write-ups, containment and documentation |
-| [`cisco-notes/`](./cisco-notes) | Notes from the Cisco Cybersecurity pathway |
 
 ## Goals
 
