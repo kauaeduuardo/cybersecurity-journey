@@ -38,4 +38,4 @@ IT student with a Computer Networks technician background and solid software dev
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/your-profile) · [GitHub](https://github.com/kauaeduuardo)
+[LinkedIn](https://www.linkedin.com/in/kau%C3%A3-eduardo-189045375/) · [GitHub](https://github.com/kauaeduuardo)
