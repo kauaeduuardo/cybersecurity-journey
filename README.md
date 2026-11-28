@@ -1,23 +1,42 @@
 # Cybersecurity Journey
 
-This repository documents my learning journey in **Linux, networking, and information security**, bringing together studies, labs, and hands-on demonstrations.
+Public log of my path toward a **Junior SOC / Blue Team Analyst** role. Here I document what I study, the labs I build and the investigations I run, all in one place.
 
-The goal is to build a portfolio showcasing my technical security skills, with a primary focus on **System Security and Application Security**.
+> 🚧 Work in progress. Content is added weekly.
 
-## Contents
+## About me
 
-- **Linux:** System administration, permissions, user management, and hardening.
-- **Networking:** Protocols, services, architecture, and network security.
-- **System Security:** Vulnerability assessment, secure configurations, and hardening.
-- **Application Security:** Vulnerability analysis, secure development practices, and Application Security concepts.
+IT student with a Computer Networks technician background and solid software development experience. I'm combining networking, Linux and programming to focus on **threat detection, security monitoring and incident response**.
 
-## Objectives
+## Currently working on
 
-- Strengthen theoretical knowledge through hands-on practice.
-- Develop labs and document their results.
-- Explore tools and techniques used in cybersecurity.
-- Build a practical portfolio focused on system and application security.
+- 🎓 Cisco Junior Cybersecurity Analyst pathway (finishing)
+- 🐧 Linux (LPIC-1) on Debian
+- 🛡️ MITRE ATT&CK fundamentals
+- 🔬 Planning a SOC home lab (log collection, alerts and investigation)
 
----
+## Repository structure
 
-This repository is continuously evolving as I develop my skills and knowledge in Cybersecurity.
+| Folder | What you'll find |
+|---|---|
+| [`linux/`](./linux) | Administration, users and permissions, log analysis, hardening |
+| [`networking/`](./networking) | Protocols, services, traffic analysis, network security |
+| [`detection/`](./detection) | Threat analysis, IoCs, detection techniques, MITRE ATT&CK notes |
+| [`incident-response/`](./incident-response) | Investigation write-ups, containment and documentation |
+| [`cisco-notes/`](./cisco-notes) | Notes from the Cisco Cybersecurity pathway |
+
+## Goals
+
+- [ ] Turn theory into hands-on practice
+- [ ] Build a SOC home lab simulating Blue Team scenarios
+- [ ] Write detection rules and map them to MITRE ATT&CK
+- [ ] Document investigations and incident reports
+- [ ] Automate log triage and analysis with scripts
+
+## Tools I'm learning
+
+`Debian` · `Wireshark` · `Docker` · `Wazuh` · `Python` · `Sigma`
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/your-profile) · [GitHub](https://github.com/kauaeduuardo)
