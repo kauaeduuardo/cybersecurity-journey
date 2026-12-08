@@ -19,7 +19,7 @@ Há diversas maneiras de injetar conteúdo nos sistemas das vítimas, incluindo:
 
 
 ### External Remote Services (T1133)
-Os atacantes podem usar serviços que ligam a rede à conexões externas como forma de invadir uma rede local. Serviços como VPNs, Citrix e outros mecanismos, permitem que usuários se conectem e consumam conteúdo interno a partir de um local externo.
+Os atacantes podem usar serviços que ligam a rede a conexões externas como forma de invadir uma rede local. Serviços como VPNs, Citrix e outros mecanismos, permitem que usuários se conectem e consumam conteúdo interno a partir de um local externo.
 
 O acesso também pode ser obtido por meio de serviços expostos que não exigem autenticação. Em ambientes em contêiner, isso pode incluir uma API Docker exposta, um servidor de API Kubernetes, um kubelet ou um aplicativo da web, como o painel do Kubernetes.
 
