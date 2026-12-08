@@ -1,9 +1,9 @@
-# Táticas de *Acesso Inicial*
+# Initial Access (TA0001)
 
 ## O que são?
 Consiste em um conjunto de técnicas que usam as vulnerabilidades na superfície de ataque em uma rede para obter uma posição inicial dentro desse ecossistema.
 
-### 1. Injeção de Conteúdo (*Content Injection*)
+### Content Injection (T1659)
 Os atacantes podem obter acesso e manter comunicação contínua com as vítimas injetando conteúdo malicioso em sistemas por meio do tráfego de rede/internet.
 
 Em vez de atrair as vítimas para cargas maliciosas de conteúdo, o adversário pode acessar as vítimas por meio de canais de transferência de dados comprometidos, nos quais consegue manipular o tráfego e injetar seu próprio conteúdo.
@@ -18,7 +18,7 @@ Há diversas maneiras de injetar conteúdo nos sistemas das vítimas, incluindo:
 3. Utilize captura de pacotes ou IDS/IPS para detectar conteúdo suspeito injetado no tráfego.
 
 
-### 2. Serviços Remotos Externos (*External Remote Services*) 
+### External Remote Services (T1133)
 Os atacantes podem usar serviços que ligam a rede à conexões externas como forma de invadir uma rede local. Serviços como VPNs, Citrix e outros mecanismos, permitem que usuários se conectem e consumam conteúdo interno a partir de um local externo.
 
 O acesso também pode ser obtido por meio de serviços expostos que não exigem autenticação. m ambientes em contêiner, isso pode incluir uma API Docker exposta, um servidor de API Kubernetes, um kubelet ou um aplicativo da web, como o painel do Kubernetes.
@@ -31,7 +31,7 @@ O acesso também pode ser obtido por meio de serviços expostos que não exigem 
 3. Conexões provenientes de endereços IP externos não autorizados direcionadas a serviços de contêiner expostos, como APIs do Docker e servidores de API do Kubernetes.
 
 
-### 3. Phishing
+### Phishing (T1566)
 Ao contrário do que muitos imaginam, o *phishing* não consiste em um ataque técnico, como a invasão de sistemas ou o comprometimento de contas privilegiadas, mas sim em uma técnica de engenharia social. Seu objetivo é manipular as vítimas por meio de mensagens fraudulentas, induzindo-as a compartilhar informações confidenciais.
 
 Essa abordagem pode levar os usuários a clicar em links maliciosos, fornecer dados pessoais ou credenciais de acesso e até mesmo instalar softwares mal-intencionados em seus dispositivos.
