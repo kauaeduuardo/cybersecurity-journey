@@ -1,41 +1,41 @@
 # Cybersecurity Journey
 
-Public log of my path toward a **Junior SOC / Blue Team Analyst** role. Here I document what I study, the labs I build and the investigations I run, all in one place.
+Registro público da minha trajetória em busca de uma oportunidade como **Analista SOC Júnior / Blue Team**. Aqui documento meus estudos, os laboratórios que desenvolvo e as investigações que realizo, tudo em um só lugar.
 
-> 🚧 Work in progress. Content is added weekly.
+> 🚧 Em desenvolvimento. Novos conteúdos são adicionados semanalmente.
 
-## About me
+## Sobre mim
 
-IT student with a Computer Networks technician background and solid software development experience. I'm combining networking, Linux and programming to focus on **threat detection, security monitoring and incident response**.
+Estudante de Tecnologia da Informação, com formação técnica em Redes de Computadores e sólida experiência em desenvolvimento de software. Estou combinando conhecimentos de redes, Linux e programação para direcionar meus estudos à **detecção de ameaças, monitoramento de segurança e resposta a incidentes**.
 
-## Currently working on
+## Atualmente trabalhando em
 
-- 🎓 Cisco Junior Cybersecurity Analyst pathway (finishing)
-- 🐧 Linux (LPIC-1) on Debian
-- 🛡️ MITRE ATT&CK fundamentals
-- 🔬 Planning a SOC home lab (log collection, alerts and investigation)
+- 🎓 Trilha Cisco Junior Cybersecurity Analyst (em fase de conclusão)
+- 🐧 Linux (LPIC-1) no Debian
+- 🛡️ Fundamentos do MITRE ATT&CK
+- 🔬 Planejamento de um laboratório SOC doméstico (coleta de logs, alertas e investigação)
 
-## Repository structure
+## Estrutura do repositório
 
-| Folder | What you'll find |
+| **Pasta** | **O que você encontrará** |
 |---|---|
-| [`linux/`](./linux) | Administration, users and permissions, log analysis, hardening |
-| [`networking/`](./networking) | Protocols, services, traffic analysis, network security |
-| [`detection/`](./detection) | Threat analysis, IoCs, detection techniques, MITRE ATT&CK notes |
-| [`incident-response/`](./incident-response) | Investigation write-ups, containment and documentation |
+| [`linux/`](https://github.com/kauaeduuardo/cybersecurity-journey/blob/main/linux) | Administração, usuários e permissões, análise de logs e hardening |
+| [`networking/`](https://github.com/kauaeduuardo/cybersecurity-journey/blob/main/networking) | Protocolos, serviços, análise de tráfego e segurança de redes |
+| [`detection/`](https://github.com/kauaeduuardo/cybersecurity-journey/blob/main/detection) | Análise de ameaças, IoCs, técnicas de detecção e anotações sobre o MITRE ATT&CK |
+| [`incident-response/`](https://github.com/kauaeduuardo/cybersecurity-journey/blob/main/incident-response) | Relatórios de investigação, contenção e documentação |
 
-## Goals
+## Objetivos
 
-- [ ] Turn theory into hands-on practice
-- [ ] Build a SOC home lab simulating Blue Team scenarios
-- [ ] Write detection rules and map them to MITRE ATT&CK
-- [ ] Document investigations and incident reports
-- [ ] Automate log triage and analysis with scripts
+- [ ] Transformar teoria em prática.
+- [ ] Construir um laboratório SOC doméstico para simular cenários de Blue Team.
+- [ ] Escrever regras de detecção e mapeá-las para o MITRE ATT&CK.
+- [ ] Documentar investigações e relatórios de incidentes.
+- [ ] Automatizar a triagem e a análise de logs por meio de scripts.
 
-## Tools I'm learning
+## Ferramentas que estou aprendendo
 
 `Debian` · `Wireshark` · `Docker` · `Wazuh` · `Python` · `Sigma`
 
-## Contact
+## Contato
 
 [LinkedIn](https://www.linkedin.com/in/kau%C3%A3-eduardo-189045375/) · [GitHub](https://github.com/kauaeduuardo)
