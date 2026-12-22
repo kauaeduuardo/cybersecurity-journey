@@ -1,0 +1,126 @@
+tcpdump: verbose output suppressed, use -v[v]... for full protocol decode
+listening on lo, link-type EN10MB (Ethernet), snapshot length 262144 bytes
+15:14:15.367531 IP 127.0.0.1.32970 > 127.0.0.1.8000: Flags [S], seq 547033335, win 65495, options [mss 65495,sackOK,TS val 3417545100 ecr 0,nop,wscale 7], length 0
+E..<..@.@.6............@ ............0.........
+............
+15:14:15.367553 IP 127.0.0.1.8000 > 127.0.0.1.32970: Flags [S.], seq 4149871547, ack 547033336, win 65483, options [mss 65495,sackOK,TS val 214704515 ecr 3417545100,nop,wscale 7], length 0
+E..<..@.@.<..........@...Z.. ........0.........
+..!.........
+15:14:15.367571 IP 127.0.0.1.32970 > 127.0.0.1.8000: Flags [.], ack 1, win 512, options [nop,nop,TS val 3417545101 ecr 214704515], length 0
+E..4..@.@.6............@ ....Z.......(.....
+......!.
+15:14:15.368164 IP 127.0.0.1.32970 > 127.0.0.1.8000: Flags [P.], seq 1:79, ack 1, win 512, options [nop,nop,TS val 3417545101 ecr 214704515], length 78
+E....	@.@.6k...........@ ....Z.......v.....
+......!.GET / HTTP/1.1
+Host: 127.0.0.1:8000
+User-Agent: curl/8.14.1
+Accept: */*
+
+
+15:14:15.368170 IP 127.0.0.1.8000 > 127.0.0.1.32970: Flags [.], ack 79, win 511, options [nop,nop,TS val 214704515 ecr 3417545101], length 0
+E..4..@.@............@...Z.. ..F.....(.....
+..!.....
+15:14:15.372246 IP 127.0.0.1.8000 > 127.0.0.1.32970: Flags [P.], seq 1:187, ack 79, win 512, options [nop,nop,TS val 214704519 ecr 3417545101], length 186
+E.....@.@..$.........@...Z.. ..F...........
+..!.....HTTP/1.0 200 OK
+Server: SimpleHTTP/0.6 Python/3.13.5
+Date: Tue, 22 Dec 2026 18:14:15 GMT
+Content-type: text/html
+Content-Length: 178
+Last-Modified: Tue, 22 Dec 2026 17:43:34 GMT
+
+
+15:14:15.372265 IP 127.0.0.1.32970 > 127.0.0.1.8000: Flags [.], ack 187, win 511, options [nop,nop,TS val 3417545105 ecr 214704519], length 0
+E..4.
+@.@.6............@ ..F.Z.v.....(.....
+......!.
+15:14:15.372391 IP 127.0.0.1.8000 > 127.0.0.1.32970: Flags [P.], seq 187:365, ack 79, win 512, options [nop,nop,TS val 214704519 ecr 3417545105], length 178
+E.....@.@..+.........@...Z.v ..F...........
+..!.....<!DOCTYPE html>
+<html>
+<head>
+	<title>Servidor leg..timo</title>
+<head>
+<body>
+	<h1>Bem vindo ao servidor original</h1>
+	<p>Esta p..gina n..o foi modificada.</p>
+</body>
+</html>
+
+15:14:15.372396 IP 127.0.0.1.32970 > 127.0.0.1.8000: Flags [.], ack 365, win 510, options [nop,nop,TS val 3417545105 ecr 214704519], length 0
+E..4..@.@.6............@ ..F.Z.(.....(.....
+......!.
+15:14:15.372439 IP 127.0.0.1.32970 > 127.0.0.1.8000: Flags [F.], seq 79, ack 365, win 512, options [nop,nop,TS val 3417545105 ecr 214704519], length 0
+E..4..@.@.6............@ ..F.Z.(.....(.....
+......!.
+15:14:15.376190 IP 127.0.0.1.8000 > 127.0.0.1.32970: Flags [F.], seq 365, ack 80, win 512, options [nop,nop,TS val 214704523 ecr 3417545105], length 0
+E..4..@.@............@...Z.( ..G.....(.....
+..!.....
+15:14:15.376218 IP 127.0.0.1.32970 > 127.0.0.1.8000: Flags [.], ack 366, win 512, options [nop,nop,TS val 3417545109 ecr 214704523], length 0
+E..4..@.@.6............@ ..G.Z.).....(.....
+......!.
+15:14:42.014185 IP 127.0.0.1.46150 > 127.0.0.1.8080: Flags [S], seq 913097887, win 65495, options [mss 65495,sackOK,TS val 910051767 ecr 0,nop,wscale 7], length 0
+E..<U.@.@............F..6l...........0.........
+6>I.........
+15:14:42.014200 IP 127.0.0.1.8080 > 127.0.0.1.46150: Flags [S.], seq 252771489, ack 913097888, win 65483, options [mss 65495,sackOK,TS val 2400788211 ecr 910051767,nop,wscale 7], length 0
+E..<..@.@.<............F....6l.......0.........
+....6>I.....
+15:14:42.014214 IP 127.0.0.1.46150 > 127.0.0.1.8080: Flags [.], ack 1, win 512, options [nop,nop,TS val 910051767 ecr 2400788211], length 0
+E..4U.@.@............F..6l...........(.....
+6>I.....
+15:14:42.016258 IP 127.0.0.1.46150 > 127.0.0.1.8080: Flags [P.], seq 1:79, ack 1, win 512, options [nop,nop,TS val 910051769 ecr 2400788211], length 78: HTTP: GET / HTTP/1.1
+E...U.@.@..U.........F..6l...........v.....
+6>I.....GET / HTTP/1.1
+Host: 127.0.0.1:8080
+User-Agent: curl/8.14.1
+Accept: */*
+
+
+15:14:42.016273 IP 127.0.0.1.8080 > 127.0.0.1.46150: Flags [.], ack 79, win 511, options [nop,nop,TS val 2400788213 ecr 910051769], length 0
+E..4v.@.@..............F....6l.......(.....
+....6>I.
+15:14:42.018837 IP 127.0.0.1.8080 > 127.0.0.1.46150: Flags [P.], seq 1:196, ack 79, win 512, options [nop,nop,TS val 2400788216 ecr 910051769], length 195: HTTP: HTTP/1.0 501 Unsupported method ('GET')
+E...v.@.@.."...........F....6l.............
+....6>I.HTTP/1.0 501 Unsupported method ('GET')
+Server: BaseHTTP/0.6 Python/3.13.5
+Date: Tue, 22 Dec 2026 18:14:42 GMT
+Connection: close
+Content-Type: text/html;charset=utf-8
+Content-Length: 356
+
+
+15:14:42.018854 IP 127.0.0.1.46150 > 127.0.0.1.8080: Flags [.], ack 196, win 511, options [nop,nop,TS val 910051772 ecr 2400788216], length 0
+E..4U.@.@............F..6l.....e.....(.....
+6>I.....
+15:14:42.019047 IP 127.0.0.1.8080 > 127.0.0.1.46150: Flags [P.], seq 196:552, ack 79, win 512, options [nop,nop,TS val 2400788216 ecr 910051772], length 356: HTTP
+E...v.@.@..............F...e6l.............
+....6>I.<!DOCTYPE HTML>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <title>Error response</title>
+    </head>
+    <body>
+        <h1>Error response</h1>
+        <p>Error code: 501</p>
+        <p>Message: Unsupported method ('GET').</p>
+        <p>Error code explanation: 501 - Server does not support this operation.</p>
+    </body>
+</html>
+
+15:14:42.019052 IP 127.0.0.1.46150 > 127.0.0.1.8080: Flags [.], ack 552, win 509, options [nop,nop,TS val 910051772 ecr 2400788216], length 0
+E..4U @.@............F..6l...........(.....
+6>I.....
+15:14:42.019094 IP 127.0.0.1.46150 > 127.0.0.1.8080: Flags [F.], seq 79, ack 552, win 512, options [nop,nop,TS val 910051772 ecr 2400788216], length 0
+E..4U!@.@............F..6l...........(.....
+6>I.....
+15:14:42.022643 IP 127.0.0.1.8080 > 127.0.0.1.46150: Flags [F.], seq 552, ack 80, win 512, options [nop,nop,TS val 2400788220 ecr 910051772], length 0
+E..4v.@.@..............F....6l.......(.....
+....6>I.
+15:14:42.022671 IP 127.0.0.1.46150 > 127.0.0.1.8080: Flags [.], ack 553, win 512, options [nop,nop,TS val 910051776 ecr 2400788220], length 0
+E..4U"@.@............F..6l...........(.....
+6>I.....
+
+24 packets captured
+48 packets received by filter
+0 packets dropped by kernel
