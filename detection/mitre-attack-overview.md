@@ -12,7 +12,7 @@ Há diversas maneiras de injetar conteúdo nos sistemas das vítimas, incluindo:
 - O adversário estar entre uma comunicação legítima entre cliente e servidor (similar ao man-in-the-middle).
 - De maneira paralela, em que o conteúdo é injetado no tráfego e segue para a vítima como falsas respostas de um servidor legítimo.
 
-[Análise e detecção de "Content Injection" em ambiente local](detection/lab/content-injection)   
+[Análise e detecção de "Content Injection" em ambiente local](lab/content-injection)   
 
 ### External Remote Services (T1133)
 Os atacantes podem usar serviços que ligam a rede a conexões externas como forma de invadir uma rede local. Serviços como VPNs, Citrix e outros mecanismos, permitem que usuários se conectem e consumam conteúdo interno a partir de um local externo.
