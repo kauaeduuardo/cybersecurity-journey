@@ -12,11 +12,7 @@ Há diversas maneiras de injetar conteúdo nos sistemas das vítimas, incluindo:
 - O adversário estar entre uma comunicação legítima entre cliente e servidor (similar ao man-in-the-middle).
 - De maneira paralela, em que o conteúdo é injetado no tráfego e segue para a vítima como falsas respostas de um servidor legítimo.
 
-#### Estratégias de detecção 
-1. Detecte a criação de arquivos suspeitos e a execução de processos acionadas pela atividade do navegador. Cargas gravadas em %AppData% ou em Temp. Crie correlações entre anomalias no tráfego da rede local e a criação de processos suspeitos.
-2. Detecte comandos curl/wget salvando cargas executáveis, seguidos de suas execuções.
-3. Utilize captura de pacotes ou IDS/IPS para detectar conteúdo suspeito injetado no tráfego.
-
+[Análise e detecção de "Content Injection" em ambiente local](detection/lab/content-injection)   
 
 ### External Remote Services (T1133)
 Os atacantes podem usar serviços que ligam a rede a conexões externas como forma de invadir uma rede local. Serviços como VPNs, Citrix e outros mecanismos, permitem que usuários se conectem e consumam conteúdo interno a partir de um local externo.
